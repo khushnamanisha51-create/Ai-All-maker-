@@ -1,0 +1,6 @@
+{
+  "name": "AI All Maker",
+  "description": "All-in-one AI creation studio to generate, preview, edit, save, and export Android apps, websites, and games without coding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
